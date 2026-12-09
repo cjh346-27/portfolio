@@ -7,11 +7,11 @@
 
 
 # Site Settings
-title                    : Your Name
-name                     : Your Name
+title                    : Claire Hwang
+name                     : Claire Hwang 
 # One line about you. It appears under your name on the home page, and it is
-# what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
+# what search engines and messaging apps show when someone shares your lines
+description              : "Mechanical engineering student at Cornell. Interested in systems validation and testing, interdisciplinary integration, and general schenaniganery. "
 
 # Theme and Style
 theme: jekyll-theme-minimal
