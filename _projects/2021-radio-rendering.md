@@ -5,7 +5,7 @@ description: Comprehensive Analysis of Boeing 737 MAX
 technologies:
   - ethics Analysis 
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/radio-machine-cad.jpg
+image: /assets/images/image.jpg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
 ---
 The crashes of Lion Air Flight 610 and Ethiopian Airlines Flight 302 (both Boeing 737 MAX aircraft) were products not only of inappropriate usage of the Maneuvering Characteristics Augmentation System (MCAS) software, but a greater symptom of failures in ethics throughout the scheduling, requirements, disclosure, and regulatory processes. Through this analysis I hope to identify the full breadth of ethical issues leading up to these crashes and contextualize them through facts and reasonable assumptions. From this breakdown, I hope to create a framework for future actions that may be used to prevent similar events in the future. 
