@@ -21,7 +21,7 @@ Our team designed, 3D-printed and wind-tunnel tested a three-blade rotor with a 
 
 We weighted the Weibull distribution by U³ to find where the wind delivers the most energy, which set a design wind speed of 5.35 m/s. We chose 1600 rpm (tip speed ratio λ = 5.57), a Clark Y airfoil at 8° angle of attack (its peak lift-to-drag), and a Betz-optimal axial induction of a = 1/3 to set the inflow angle along the span. That gave a twist from 26.3° at the root to −1.2° at the tip and a 1/r chord taper from 1.67 in to 0.56 in, slightly widened for a printable trailing edge. Integrating sectional lift and drag forces gave a peak bending stress of 2.03 MPa, a safety factor above 24, and a predicted Cp of 0.30 (2.0 W average power).
 
-![CAD model of the blade](images/cad_model.png)
+![CAD model of the blade](/assets/images/cad_model.png)
 
 *Figure 1. CAD model: 6.00 in span, 0.828 in axial extent, standard hub attachment.*
 
