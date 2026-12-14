@@ -35,6 +35,6 @@ Cp actually peaked at λ ≈ 7.4–7.8, and the best Cp was 0.075 (0.71 W at 5.3
 
 *Figure 2. Measured Cp vs. λ. Peaks (stars) sit near λ ≈ 7.4–7.8, well right of the design λ = 5.57.*
 
-![Measured vs. predicted shaft power](/assets/images/power_vs_rpm.png)
+![Measured vs. predicted shaft power]({{ '/assets/images/power_vs_rpm.png' | relative_url }})
 
 *Figure 3. Measured shaft power (markers) vs. predicted power at Cp = 0.30 (dashed, with 0.25–0.35 band).*
