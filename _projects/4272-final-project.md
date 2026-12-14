@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Wind Turbine Design Project 
-description: Just a spaceship that I designed
+description: Synopsis of Wind Turbine Design Project 
 technologies:
   - CAD
   - 3D Printing
